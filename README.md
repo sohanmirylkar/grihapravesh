@@ -1,5 +1,7 @@
 # Griha Pravesh Event Website
 
+**[View the live website](https://sohanmirylkar.github.io/grihapravesh/)**
+
 A responsive single-page website for presenting the details of a Griha Pravesh—an Indian housewarming ceremony. It combines event information, imagery, navigation, and front-end interactions in a polished static experience.
 
 ## Features
